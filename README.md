@@ -76,4 +76,4 @@ PLA works fine. Measure your own modules: boards from different sellers can be s
 
 ## License
 - Code: MIT (see `LICENSE`)
-- 3D design: CC BY 4.0 (free to use and remix, please credit MacroLab DIY)
+- 3D design: CC BY-NC 4.0 (free to use and remix for non-commercial use, please credit MacroLab DIY)
